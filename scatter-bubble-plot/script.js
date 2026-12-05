@@ -94,9 +94,9 @@ function drawGraphic() {
       .attr('stroke-width', 1);
 
     sizeLegendItems.append('span')
+      .attr('class', 'legend--text')
       .style('margin-left', '5px')
       .style('margin-right', '15px')
-      .style('font-size', '12px')
       .text(d => d3.format(config.sizeConfig.sizeLabelFormat)(d)+` ${config.sizeConfig.sizeLabel}`);
   }else{
     
