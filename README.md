@@ -37,6 +37,9 @@ each chart template.
 
 ## Making changes to templates
 
+See the [contributing guide](CONTRIBUTING.MD) for local setup,
+development checks and pull request guidance.
+
 ### If there’s a problem with a template
 
 Please raise an [issue](https://github.com/ONSdigital/Charts/issues) and
