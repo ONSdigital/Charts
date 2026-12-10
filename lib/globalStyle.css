@@ -405,6 +405,11 @@ g.point-marker path {
   forced-color-adjust: none;
 }
 
+/* SVG legend icons (stacked column charts): keep their size when a long label wraps */
+.legend--icon--svg {
+  flex-shrink: 0;
+}
+
 .legend--text {
   color: var(--ons-color-grey-75);
   line-height: 14px;
