@@ -28,6 +28,8 @@ See the (work-in-progress) [accessibility report](https://onsdigital.github.io/C
 
 ## Making changes to templates
 
+See the [contributing guide](CONTRIBUTING.MD) for local setup, development checks and pull request guidance.
+
 ### If there's a problem with a template
 Please raise an [issue](https://github.com/ONSdigital/Charts/issues) and the team will have a look.
 
@@ -53,7 +55,7 @@ Make a branch and name it something descriptive e.g. feature/new-autocomplete. O
 ```
 
 ```{r}
-to_exclude <- c("lib", "chart-menu", "ONS charts cheat sheet.svg", "Modularisation_notes.md", "README.md", "README.rmarkdown", "refresh.bat", "reports", "schema.JSON", "sitemap.xml", "ONSCharts.Rproj", "README.Rmd")
+to_exclude <- c("lib", "chart-menu", "ONS charts cheat sheet.svg", "Modularisation_notes.md", "README.md", "README.rmarkdown", "refresh.bat", "reports", "schema.JSON", "sitemap.xml", "ONSCharts.Rproj", "README.Rmd", "CONTRIBUTING.MD")
 folders <- dir()
 folders <- folders[!(folders %in% to_exclude)]
 chart_names <- .simpleCap(gsub("-", " ", folders))
