@@ -23,25 +23,17 @@ branch or pull request for it.
 
 ## Set up a local preview
 
-You need Git, a modern web browser and a local HTTP server. The templates are
-static HTML, CSS and JavaScript; there is no repository-wide build step.
+You need Git, Visual Studio Code and the [Live Server extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server) (or an alternative way of running a local server).
 
-1. Clone the repository, or your fork if you do not have write access.
-2. Create a descriptively named branch from an up-to-date `main`, for example
-   `feature/new-chart` or `fix/line-chart-labels`.
-3. Serve the repository root, not an individual chart folder, so relative links
-   to `lib/` work.
+The templates use HTML, CSS and JavaScript, so there's no need to build the project before previewing your changes.
 
-For example, with Python 3 installed, run this from the repository root:
+- Clone the repository, or your fork if you do not have write access.
+- Create a descriptively named branch from an up-to-date `main`, for example `feature/new-chart` or `fix/line-chart-labels`.
+- Open the repository folder in VS Code.
+- Open the `index.html` file for the template you want to preview.
+- Right-click in the editor and select Show Preview to open a live preview of the template.
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open <http://127.0.0.1:8000/line-chart/> or replace `line-chart` with the template
-you are changing. Use HTTP rather than opening `index.html` directly, because
-templates load data and JavaScript modules. Some assets, such as D3 and fonts,
-are loaded from external services and need an internet connection.
+The preview will automatically update as you make changes. Some assets, such as D3 and fonts, are loaded from external services and require an internet connection.
 
 ## Find the right files
 
